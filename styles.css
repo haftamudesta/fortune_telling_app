@@ -245,7 +245,6 @@ h5 {
     z-index: 3;
 }
 
-/* Small devices (phones in landscape, ≥ 600px) */
 @media screen and (min-width: 600px) {
     h1 {
         font-size: 3rem;
@@ -266,7 +265,6 @@ h5 {
     }
 }
 
-/* Add to your CSS file (e.g., style.css) */
 .img-loader {
     width: 80px;
     height: 120px;
